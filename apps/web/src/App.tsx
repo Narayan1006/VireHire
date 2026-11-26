@@ -8,6 +8,7 @@ import { RegisterPage } from "@/pages/Register";
 import { JobsListPage } from "@/pages/JobsList";
 import { JobNewPage } from "@/pages/JobNew";
 import { JobDetailPage } from "@/pages/JobDetail";
+import { LandingPage } from "@/pages/Landing";
 
 export default function App() {
   return (
@@ -61,9 +62,9 @@ export default function App() {
                 }
               />
 
-              {/* Default redirects */}
-              <Route path="/" element={<Navigate to="/jobs" replace />} />
-              <Route path="*" element={<Navigate to="/jobs" replace />} />
+              {/* Public landing page */}
+              <Route path="/" element={<LandingPage />} />
+              <Route path="*" element={<Navigate to="/" replace />} />
             </Routes>
           </main>
           <Footer />
