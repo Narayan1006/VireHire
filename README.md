@@ -12,7 +12,7 @@
 
 | Service | Stack & Host | Live Production URL |
 |---|---|---|
-| **Frontend Application** | React 19, TypeScript, Tailwind, Vite on **Vercel** | 🔗 **[https://web-zeta-ruddy-39.vercel.app](https://web-zeta-ruddy-39.vercel.app)** |
+| **Frontend Application** | React 19, TypeScript, Tailwind, Vite on **Vercel** | 🔗 **[https://verihire.narayan06.me](https://verihire.narayan06.me)** |
 | **Backend API** | Python 3.12, FastAPI, Uvicorn on **Render** | 🔗 **[https://virehire-fhl2.onrender.com](https://virehire-fhl2.onrender.com)** |
 | **API Health Endpoint** | PostgreSQL connection check | 🔗 **[https://virehire-fhl2.onrender.com/health](https://virehire-fhl2.onrender.com/health)** |
 | **Database** | Supabase (PostgreSQL 16 + pgvector) | 📦 Project Ref: `qwyqemvadtbeoktzldon` |

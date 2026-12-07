@@ -14,7 +14,7 @@ services:
       - key: JWT_SECRET
         sync: false
       - key: CORS_ORIGINS
-        value: "https://web-zeta-ruddy-39.vercel.app,http://localhost:5173"
+        value: "https://verihire.narayan06.me,https://web-zeta-ruddy-39.vercel.app,http://localhost:5173"
       - key: GITHUB_TOKEN
         sync: false
       - key: GROQ_API_KEY

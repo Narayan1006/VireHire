@@ -56,12 +56,12 @@ def test_settings_fail_when_jwt_secret_too_short(monkeypatch):
 def test_settings_success_with_valid_env(monkeypatch):
     monkeypatch.setenv("DATABASE_URL", "postgresql+psycopg://user:pass@localhost:5432/db")
     monkeypatch.setenv("JWT_SECRET", "super-secret-jwt-key-min-32-chars")
-    monkeypatch.setenv("CORS_ORIGINS", "https://verihire.vercel.app,http://localhost:5173")
+    monkeypatch.setenv("CORS_ORIGINS", "https://verihire.narayan06.me,http://localhost:5173")
 
     s = Settings(_env_file=None)
     assert s.database_url == "postgresql+psycopg://user:pass@localhost:5432/db"
     assert s.jwt_secret == "super-secret-jwt-key-min-32-chars"
-    assert s.cors_origin_list == ["https://verihire.vercel.app", "http://localhost:5173"]
+    assert s.cors_origin_list == ["https://verihire.narayan06.me", "http://localhost:5173"]
 
 
 def test_max_csv_rows_default_and_ceiling(monkeypatch):
